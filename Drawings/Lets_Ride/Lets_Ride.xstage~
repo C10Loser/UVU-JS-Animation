@@ -366,9 +366,95 @@
     <dwg name="7"/>
    </drawings>
   </element>
-  <element id="23" elementName="Lguybody" elementFolder="Lguybody" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
-  <element id="24" elementName="Lguyhead" elementFolder="Lguyhead" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
-  <element id="25" elementName="Lguyface" elementFolder="Lguyface" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
+  <element id="23" elementName="Lguybody" elementFolder="Lguybody" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+    <dwg name="7"/>
+    <dwg name="8"/>
+    <dwg name="9"/>
+    <dwg name="10"/>
+    <dwg name="11"/>
+    <dwg name="12"/>
+   </drawings>
+  </element>
+  <element id="24" elementName="Lguyhead" elementFolder="Lguyhead" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+    <dwg name="7"/>
+    <dwg name="8"/>
+    <dwg name="9"/>
+    <dwg name="10"/>
+    <dwg name="11"/>
+    <dwg name="12"/>
+    <dwg name="13"/>
+    <dwg name="14"/>
+    <dwg name="15"/>
+    <dwg name="16"/>
+    <dwg name="17"/>
+    <dwg name="18"/>
+    <dwg name="19"/>
+    <dwg name="20"/>
+    <dwg name="21"/>
+    <dwg name="22"/>
+    <dwg name="23"/>
+   </drawings>
+  </element>
+  <element id="25" elementName="Lguyface" elementFolder="Lguyface" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+    <dwg name="7"/>
+    <dwg name="8"/>
+    <dwg name="9"/>
+    <dwg name="10"/>
+    <dwg name="11"/>
+    <dwg name="12"/>
+    <dwg name="13"/>
+    <dwg name="14"/>
+    <dwg name="15"/>
+    <dwg name="16"/>
+    <dwg name="17"/>
+    <dwg name="18"/>
+    <dwg name="19"/>
+    <dwg name="20"/>
+    <dwg name="21"/>
+    <dwg name="22"/>
+    <dwg name="23"/>
+    <dwg name="24"/>
+    <dwg name="25"/>
+    <dwg name="26"/>
+    <dwg name="27"/>
+    <dwg name="28"/>
+    <dwg name="29"/>
+    <dwg name="30"/>
+    <dwg name="31"/>
+    <dwg name="32"/>
+    <dwg name="33"/>
+    <dwg name="34"/>
+    <dwg name="35"/>
+    <dwg name="36"/>
+    <dwg name="37"/>
+    <dwg name="38"/>
+    <dwg name="39"/>
+    <dwg name="40"/>
+    <dwg name="41"/>
+    <dwg name="42"/>
+   </drawings>
+  </element>
   <element id="26" elementName="Seatbelt" elementFolder="Seatbelt" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
    <drawings>
     <dwg name="1"/>
@@ -468,6 +554,44 @@
   <element id="29" elementName="Rguyface" elementFolder="Rguyface" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
    <drawings>
     <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+    <dwg name="7"/>
+    <dwg name="8"/>
+    <dwg name="9"/>
+    <dwg name="10"/>
+    <dwg name="11"/>
+    <dwg name="12"/>
+    <dwg name="13"/>
+    <dwg name="14"/>
+    <dwg name="15"/>
+    <dwg name="16"/>
+    <dwg name="17"/>
+    <dwg name="18"/>
+    <dwg name="19"/>
+    <dwg name="20"/>
+    <dwg name="21"/>
+    <dwg name="22"/>
+    <dwg name="23"/>
+    <dwg name="24"/>
+    <dwg name="25"/>
+    <dwg name="26"/>
+    <dwg name="27"/>
+    <dwg name="28"/>
+    <dwg name="29"/>
+    <dwg name="30"/>
+    <dwg name="31"/>
+    <dwg name="32"/>
+    <dwg name="33"/>
+    <dwg name="34"/>
+    <dwg name="35"/>
+    <dwg name="36"/>
+    <dwg name="37"/>
+    <dwg name="38"/>
+    <dwg name="39"/>
    </drawings>
   </element>
   <element id="30" elementName="Rguyhands" elementFolder="Rguyhands" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
@@ -497,9 +621,33 @@
     <dwg name="4"/>
    </drawings>
   </element>
-  <element id="32" elementName="Brakes" elementFolder="Brakes" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
-  <element id="33" elementName="Keyhand" elementFolder="Keyhand" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
-  <element id="34" elementName="Keygear" elementFolder="Keygear" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
+  <element id="32" elementName="Brakes" elementFolder="Brakes" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+   </drawings>
+  </element>
+  <element id="33" elementName="Keyhand" elementFolder="Keyhand" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+   </drawings>
+  </element>
+  <element id="34" elementName="Keygear" elementFolder="Keygear" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+   </drawings>
+  </element>
   <element id="35" elementName="Glasses" elementFolder="Glasses" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
    <drawings>
     <dwg name="1"/>
@@ -531,8 +679,19 @@
     <dwg name="13"/>
    </drawings>
   </element>
-  <element id="37" elementName="Steeringshift" elementFolder="Steeringshift" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
-  <element id="38" elementName="ShiftGear" elementFolder="ShiftGear" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
+  <element id="37" elementName="Steeringshift" elementFolder="Steeringshift" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+   </drawings>
+  </element>
+  <element id="38" elementName="ShiftGear" elementFolder="ShiftGear" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+   </drawings>
+  </element>
   <element id="39" elementName="Shifthand" elementFolder="Shifthand" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
    <drawings>
     <dwg name="1"/>
@@ -545,7 +704,18 @@
   </element>
   <element id="40" elementName="carfront" elementFolder="carfront" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
   <element id="41" elementName="carback" elementFolder="carback" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
-  <element id="42" elementName="Lguyhand" elementFolder="Lguyhand" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
+  <element id="42" elementName="Lguyhand" elementFolder="Lguyhand" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+    <dwg name="7"/>
+    <dwg name="8"/>
+   </drawings>
+  </element>
   <element id="43" elementName="carfront_1" elementFolder="carfront_1" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
    <drawings>
     <dwg name="1"/>
@@ -557,7 +727,21 @@
     <dwg name="7"/>
    </drawings>
   </element>
-  <element id="44" elementName="carback_1" elementFolder="carback_1" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements"/>
+  <element id="44" elementName="carback_1" elementFolder="carback_1" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
+   <drawings>
+    <dwg name="1"/>
+    <dwg name="2"/>
+    <dwg name="3"/>
+    <dwg name="4"/>
+    <dwg name="5"/>
+    <dwg name="6"/>
+    <dwg name="7"/>
+    <dwg name="8"/>
+    <dwg name="9"/>
+    <dwg name="10"/>
+    <dwg name="11"/>
+   </drawings>
+  </element>
  </elements>
  <options>
   <metrics unitAspectRatioX="4" unitAspectRatioY="3" numberOfUnitsX="24" numberOfUnitsY="24" numberOfUnitsZ="12"/>
@@ -581,7 +765,7 @@
     <column type="0" name="Drawing" displayOrder="0" width="100" anonymous="true" id="1">
      <elementSeq exposures="1-310" val="1" id="1"/>
     </column>
-    <column type="0" name="ATV-0D5A4A034FB02360" displayOrder="0" width="100" anonymous="true" id="2">
+    <column type="0" name="ATV-0D5A4A034FB02360" display="false" displayOrder="0" width="100" anonymous="true" id="2">
      <elementSeq exposures="1-4" val="1" id="2"/>
      <elementSeq exposures="5-8" val="2" id="2"/>
      <elementSeq exposures="9-12" val="3" id="2"/>
@@ -603,7 +787,7 @@
      <elementSeq exposures="197-216" val="15" id="2"/>
      <elementSeq exposures="217-308" val="19" id="2"/>
     </column>
-    <column type="0" name="ATV-0D5A4A034FB31070" displayOrder="0" width="100" anonymous="true" id="3">
+    <column type="0" name="ATV-0D5A4A034FB31070" display="false" displayOrder="0" width="100" anonymous="true" id="3">
      <elementSeq exposures="1-40" val="1" id="3"/>
      <elementSeq exposures="41-44" val="2" id="3"/>
      <elementSeq exposures="45-48,57-60" val="3" id="3"/>
@@ -628,7 +812,7 @@
      <elementSeq exposures="155-216" val="25" id="3"/>
      <elementSeq exposures="217-308" val="28" id="3"/>
     </column>
-    <column type="0" name="ATV-0D5A4A034FBE473F" displayOrder="0" width="100" anonymous="true" id="4">
+    <column type="0" name="ATV-0D5A4A034FBE473F" display="false" displayOrder="0" width="100" anonymous="true" id="4">
      <elementSeq exposures="149-154" val="1" id="4"/>
      <elementSeq exposures="155-216" val="2" id="4"/>
      <elementSeq exposures="225-228" val="23" id="4"/>
@@ -637,7 +821,7 @@
      <elementSeq exposures="237-240,253-256,269-272,285-288,301-304" val="11" id="4"/>
      <elementSeq exposures="241-244,257-260,273-276,289-292,305-308" val="12" id="4"/>
     </column>
-    <column type="0" name="ATV-0D5A4A034FBEE30C" displayOrder="0" width="100" anonymous="true" id="5">
+    <column type="0" name="ATV-0D5A4A034FBEE30C" display="false" displayOrder="0" width="100" anonymous="true" id="5">
      <elementSeq exposures="165-166" val="1" id="5"/>
      <elementSeq exposures="167-172" val="2" id="5"/>
      <elementSeq exposures="173-174" val="3" id="5"/>
@@ -651,7 +835,7 @@
      <elementSeq exposures="259-262" val="12" id="5"/>
      <elementSeq exposures="263-308" val="15" id="5"/>
     </column>
-    <column type="0" name="ATV-0D5A4A034FBEE38E" displayOrder="0" width="100" anonymous="true" id="6">
+    <column type="0" name="ATV-0D5A4A034FBEE38E" display="false" displayOrder="0" width="100" anonymous="true" id="6">
      <elementSeq exposures="181-188" val="1" id="6"/>
      <elementSeq exposures="189-190" val="10" id="6"/>
      <elementSeq exposures="191-216" val="9" id="6"/>
@@ -661,23 +845,23 @@
      <elementSeq exposures="279-282" val="8" id="6"/>
      <elementSeq exposures="283-308" val="6" id="6"/>
     </column>
-    <column type="0" name="ATV-0D5A4A034FBEE3F3" displayOrder="0" width="100" anonymous="true" id="7">
+    <column type="0" name="ATV-0D5A4A034FBEE3F3" display="false" displayOrder="0" width="100" anonymous="true" id="7">
      <elementSeq exposures="197-205" val="1" id="7"/>
      <elementSeq exposures="206-216" val="2" id="7"/>
     </column>
-    <column type="0" name="ATV-0D5A51F61A252812" displayOrder="0" width="100" anonymous="true" id="8">
+    <column type="0" name="ATV-0D5A51F61A252812" display="false" displayOrder="0" width="100" anonymous="true" id="8">
      <elementSeq exposures="198-199" val="4" id="8"/>
      <elementSeq exposures="200-201" val="1" id="8"/>
      <elementSeq exposures="202-205" val="2" id="8"/>
      <elementSeq exposures="206-216" val="3" id="8"/>
     </column>
-    <column type="0" name="ATV-0D6B5C943D4A024024A0E25A" displayOrder="0" width="100" anonymous="true" id="9">
+    <column type="0" name="ATV-0D6B5C943D4A024024A0E25A" display="false" displayOrder="0" width="100" anonymous="true" id="9">
      <elementSeq exposures="1-271" val="1" id="9"/>
     </column>
-    <column type="0" name="ATV-0DA85C573D4F026124A1A6AB" displayOrder="0" width="100" anonymous="true" id="10">
+    <column type="0" name="ATV-0DA85C573D4F026124A1A6AB" display="false" displayOrder="0" width="100" anonymous="true" id="10">
      <elementSeq exposures="1-32" val="1" id="10"/>
     </column>
-    <column type="0" name="leftroughs" display="false" displayOrder="0" width="100" anonymous="true" id="11">
+    <column type="0" name="leftroughs" displayOrder="0" width="100" anonymous="true" id="11">
      <elementSeq exposures="1-40" val="15" id="11"/>
      <elementSeq exposures="107-115" val="26" id="11"/>
      <elementSeq exposures="116-117" val="27" id="11"/>
@@ -739,7 +923,7 @@
       <lipSync showSoundForm="0"/>
      </soundSequence>
     </column>
-    <column type="0" name="ATV-0D5F4A8CBA904430" display="false" displayOrder="0" width="100" anonymous="true" id="12">
+    <column type="0" name="ATV-0D5F4A8CBA904430" displayOrder="0" width="100" anonymous="true" id="12">
      <elementSeq exposures="1-40" val="6" id="12"/>
      <elementSeq exposures="41-72" val="7" id="12"/>
      <elementSeq exposures="73-106" val="8" id="12"/>
@@ -752,7 +936,7 @@
      <elementSeq exposures="193-216" val="4" id="12"/>
      <elementSeq exposures="217-310" val="1" id="12"/>
     </column>
-    <column type="0" name="Rightroughs" display="false" displayOrder="0" width="100" anonymous="true" id="13">
+    <column type="0" name="Rightroughs" displayOrder="0" width="100" anonymous="true" id="13">
      <elementSeq exposures="1-4" val="1" id="13"/>
      <elementSeq exposures="5-8" val="3" id="13"/>
      <elementSeq exposures="9-12" val="2" id="13"/>
@@ -787,7 +971,7 @@
      <elementSeq exposures="279-282" val="20" id="13"/>
      <elementSeq exposures="283-310" val="21" id="13"/>
     </column>
-    <column type="0" name="ATV-0D6040903D119603" display="false" displayOrder="0" width="100" anonymous="true" id="14">
+    <column type="0" name="ATV-0D6040903D119603" displayOrder="0" width="100" anonymous="true" id="14">
      <elementSeq exposures="41-44" val="1" id="14"/>
      <elementSeq exposures="45-48" val="2" id="14"/>
      <elementSeq exposures="49-50" val="3" id="14"/>
@@ -826,7 +1010,7 @@
      <elementSeq exposures="259-262" val="36" id="14"/>
      <elementSeq exposures="263-310" val="37" id="14"/>
     </column>
-    <column type="0" name="ATV-0D6046C1BB197CBE" display="false" displayOrder="0" width="100" anonymous="true" id="15">
+    <column type="0" name="ATV-0D6046C1BB197CBE" displayOrder="0" width="100" anonymous="true" id="15">
      <elementSeq exposures="183-184" val="1" id="15"/>
      <elementSeq exposures="185-186" val="2" id="15"/>
      <elementSeq exposures="187-188" val="3" id="15"/>
@@ -843,7 +1027,7 @@
      <elementSeq exposures="240-241,260-261,280-281,300-301,320-321" val="10" id="15"/>
      <elementSeq exposures="242-243,262-263,282-283,302-303,322-323" val="23" id="15"/>
     </column>
-    <column type="0" name="ATV-0D60496EFD10D512" display="false" displayOrder="0" width="100" anonymous="true" id="16">
+    <column type="0" name="ATV-0D60496EFD10D512" displayOrder="0" width="100" anonymous="true" id="16">
      <elementSeq exposures="187-188" val="1" id="16"/>
      <elementSeq exposures="189-190" val="2" id="16"/>
      <elementSeq exposures="191-192" val="3" id="16"/>
@@ -851,7 +1035,7 @@
      <elementSeq exposures="195-196" val="5" id="16"/>
      <elementSeq exposures="217-310" val="6" id="16"/>
     </column>
-    <column type="0" name="ATV-0D60496EFD14CE6E" display="false" displayOrder="0" width="100" anonymous="true" id="18">
+    <column type="0" name="ATV-0D60496EFD14CE6E" displayOrder="0" width="100" anonymous="true" id="18">
      <elementSeq exposures="197-216" val="1" id="18"/>
      <elementSeq exposures="217-270" val="2" id="18"/>
      <elementSeq exposures="271-274" val="3" id="18"/>
@@ -859,14 +1043,14 @@
      <elementSeq exposures="279-282" val="5" id="18"/>
      <elementSeq exposures="283-310" val="6" id="18"/>
     </column>
-    <column type="0" name="ATV-0D60496EFD14CEEB" display="false" displayOrder="0" width="100" anonymous="true" id="19">
+    <column type="0" name="ATV-0D60496EFD14CEEB" displayOrder="0" width="100" anonymous="true" id="19">
      <elementSeq exposures="197-204" val="1" id="19"/>
      <elementSeq exposures="205-206" val="6" id="19"/>
      <elementSeq exposures="207-208" val="3" id="19"/>
      <elementSeq exposures="209-210" val="2" id="19"/>
      <elementSeq exposures="211-216" val="5" id="19"/>
     </column>
-    <column type="0" name="ATV-0D60496EFD1590D1" display="false" displayOrder="0" width="100" anonymous="true" id="20">
+    <column type="0" name="ATV-0D60496EFD1590D1" displayOrder="0" width="100" anonymous="true" id="20">
      <elementSeq exposures="199-200" val="1" id="20"/>
      <elementSeq exposures="201-202" val="2" id="20"/>
      <elementSeq exposures="203-204" val="3" id="20"/>
@@ -883,9 +1067,89 @@
      <elementSeq exposures="149-216" val="5" id="22"/>
      <elementSeq exposures="217-311" val="7" id="22"/>
     </column>
-    <column type="0" name="ATV-0D6049B67422FC05" displayOrder="0" width="100" anonymous="true" id="23"/>
-    <column type="0" name="ATV-0D6049B67422FC82" displayOrder="0" width="100" anonymous="true" id="24"/>
-    <column type="0" name="ATV-0D6049B67422FCFF" displayOrder="0" width="100" anonymous="true" id="25"/>
+    <column type="0" name="ATV-0D6049B67422FC05" displayOrder="0" width="100" anonymous="true" id="23">
+     <elementSeq exposures="1-40" val="1" id="23"/>
+     <elementSeq exposures="73-76" val="2" id="23"/>
+     <elementSeq exposures="77-78" val="8" id="23"/>
+     <elementSeq exposures="79-80" val="3" id="23"/>
+     <elementSeq exposures="81-82" val="9" id="23"/>
+     <elementSeq exposures="83-84" val="4" id="23"/>
+     <elementSeq exposures="85-90" val="5" id="23"/>
+     <elementSeq exposures="91-92" val="6" id="23"/>
+     <elementSeq exposures="93-96" val="7" id="23"/>
+     <elementSeq exposures="97-100" val="10" id="23"/>
+     <elementSeq exposures="101-106" val="11" id="23"/>
+     <elementSeq exposures="217-310" val="12" id="23"/>
+    </column>
+    <column type="0" name="ATV-0D6049B67422FC82" displayOrder="0" width="100" anonymous="true" id="24">
+     <elementSeq exposures="1-40" val="1" id="24"/>
+     <elementSeq exposures="73-76" val="2" id="24"/>
+     <elementSeq exposures="77-78" val="3" id="24"/>
+     <elementSeq exposures="79-80" val="4" id="24"/>
+     <elementSeq exposures="81-82" val="5" id="24"/>
+     <elementSeq exposures="83-84" val="7" id="24"/>
+     <elementSeq exposures="85-90" val="6" id="24"/>
+     <elementSeq exposures="91-92" val="8" id="24"/>
+     <elementSeq exposures="93-94" val="14" id="24"/>
+     <elementSeq exposures="95-96" val="9" id="24"/>
+     <elementSeq exposures="97-98" val="13" id="24"/>
+     <elementSeq exposures="99-100" val="10" id="24"/>
+     <elementSeq exposures="101-104" val="11" id="24"/>
+     <elementSeq exposures="105-106" val="12" id="24"/>
+     <elementSeq exposures="217-249" val="15" id="24"/>
+     <elementSeq exposures="250-251" val="17" id="24"/>
+     <elementSeq exposures="252-253" val="19" id="24"/>
+     <elementSeq exposures="254-255" val="20" id="24"/>
+     <elementSeq exposures="256-257" val="18" id="24"/>
+     <elementSeq exposures="258-259" val="22" id="24"/>
+     <elementSeq exposures="260-261" val="21" id="24"/>
+     <elementSeq exposures="262-263" val="23" id="24"/>
+     <elementSeq exposures="264-310" val="16" id="24"/>
+    </column>
+    <column type="0" name="ATV-0D6049B67422FCFF" displayOrder="0" width="100" anonymous="true" id="25">
+     <elementSeq exposures="1-16,23-40" val="1" id="25"/>
+     <elementSeq exposures="17-18,21-22" val="2" id="25"/>
+     <elementSeq exposures="19-20" val="3" id="25"/>
+     <elementSeq exposures="73-74" val="4" id="25"/>
+     <elementSeq exposures="75-76" val="5" id="25"/>
+     <elementSeq exposures="77-78" val="7" id="25"/>
+     <elementSeq exposures="79-80" val="6" id="25"/>
+     <elementSeq exposures="81-82" val="8" id="25"/>
+     <elementSeq exposures="83-84" val="9" id="25"/>
+     <elementSeq exposures="85-88" val="10" id="25"/>
+     <elementSeq exposures="89-90" val="11" id="25"/>
+     <elementSeq exposures="91-92" val="12" id="25"/>
+     <elementSeq exposures="93-94" val="13" id="25"/>
+     <elementSeq exposures="95-96" val="14" id="25"/>
+     <elementSeq exposures="97-98" val="15" id="25"/>
+     <elementSeq exposures="99-100" val="16" id="25"/>
+     <elementSeq exposures="101-102" val="17" id="25"/>
+     <elementSeq exposures="103-104" val="18" id="25"/>
+     <elementSeq exposures="105-106" val="19" id="25"/>
+     <elementSeq exposures="217-221" val="20" id="25"/>
+     <elementSeq exposures="222-223" val="26" id="25"/>
+     <elementSeq exposures="224-227" val="22" id="25"/>
+     <elementSeq exposures="228-229" val="27" id="25"/>
+     <elementSeq exposures="230-235" val="21" id="25"/>
+     <elementSeq exposures="236-237" val="28" id="25"/>
+     <elementSeq exposures="238-239" val="23" id="25"/>
+     <elementSeq exposures="240-245" val="24" id="25"/>
+     <elementSeq exposures="246-247" val="25" id="25"/>
+     <elementSeq exposures="248-249" val="30" id="25"/>
+     <elementSeq exposures="250-251" val="32" id="25"/>
+     <elementSeq exposures="252-253" val="29" id="25"/>
+     <elementSeq exposures="254-255" val="33" id="25"/>
+     <elementSeq exposures="256-257" val="34" id="25"/>
+     <elementSeq exposures="258-259" val="35" id="25"/>
+     <elementSeq exposures="260-261" val="36" id="25"/>
+     <elementSeq exposures="262-263" val="37" id="25"/>
+     <elementSeq exposures="264-270" val="31" id="25"/>
+     <elementSeq exposures="271-272" val="39" id="25"/>
+     <elementSeq exposures="273-278,285-292,299-310" val="38" id="25"/>
+     <elementSeq exposures="279-280,293-294" val="40" id="25"/>
+     <elementSeq exposures="281-282,295-296" val="41" id="25"/>
+     <elementSeq exposures="283-284,297-298" val="42" id="25"/>
+    </column>
     <column type="0" name="ATV-0D6049B67422FD7C" displayOrder="0" width="100" anonymous="true" id="26">
      <elementSeq exposures="1-12" val="1" id="26"/>
      <elementSeq exposures="13-16" val="2" id="26"/>
@@ -976,7 +1240,41 @@
      <elementSeq exposures="279-282" val="39" id="28"/>
      <elementSeq exposures="283-310" val="40" id="28"/>
     </column>
-    <column type="0" name="ATV-0D6049B67422FEF3" displayOrder="0" width="100" anonymous="true" id="29"/>
+    <column type="0" name="ATV-0D6049B67422FEF3" displayOrder="0" width="100" anonymous="true" id="29">
+     <elementSeq exposures="1-4" val="25" id="29"/>
+     <elementSeq exposures="5-8" val="26" id="29"/>
+     <elementSeq exposures="9-12" val="27" id="29"/>
+     <elementSeq exposures="13-16" val="28" id="29"/>
+     <elementSeq exposures="17-20" val="29" id="29"/>
+     <elementSeq exposures="21-24" val="30" id="29"/>
+     <elementSeq exposures="25-28" val="31" id="29"/>
+     <elementSeq exposures="29-32" val="32" id="29"/>
+     <elementSeq exposures="33-36" val="33" id="29"/>
+     <elementSeq exposures="37-38" val="34" id="29"/>
+     <elementSeq exposures="39-40" val="35" id="29"/>
+     <elementSeq exposures="41-42" val="36" id="29"/>
+     <elementSeq exposures="43-44" val="38" id="29"/>
+     <elementSeq exposures="45-48" val="37" id="29"/>
+     <elementSeq exposures="49" val="39" id="29"/>
+     <elementSeq exposures="181-182" val="7" id="29"/>
+     <elementSeq exposures="183-184" val="2" id="29"/>
+     <elementSeq exposures="185-186" val="3" id="29"/>
+     <elementSeq exposures="187-188" val="4" id="29"/>
+     <elementSeq exposures="189-190" val="5" id="29"/>
+     <elementSeq exposures="191-216" val="6" id="29"/>
+     <elementSeq exposures="217-220" val="14" id="29"/>
+     <elementSeq exposures="221-224" val="15" id="29"/>
+     <elementSeq exposures="225-228" val="16" id="29"/>
+     <elementSeq exposures="229-270" val="8" id="29"/>
+     <elementSeq exposures="271-272" val="17" id="29"/>
+     <elementSeq exposures="273-274" val="21" id="29"/>
+     <elementSeq exposures="275-276" val="18" id="29"/>
+     <elementSeq exposures="277-278" val="22" id="29"/>
+     <elementSeq exposures="279-280" val="19" id="29"/>
+     <elementSeq exposures="281-282" val="23" id="29"/>
+     <elementSeq exposures="283-284" val="20" id="29"/>
+     <elementSeq exposures="285-310" val="24" id="29"/>
+    </column>
     <column type="0" name="ATV-0D6049B67422FF70" displayOrder="0" width="100" anonymous="true" id="30">
      <elementSeq exposures="1-4" val="2" id="30"/>
      <elementSeq exposures="5-8" val="3" id="30"/>
@@ -999,9 +1297,27 @@
      <elementSeq exposures="181-196" val="3" id="31"/>
      <elementSeq exposures="197-216" val="4" id="31"/>
     </column>
-    <column type="0" name="ATV-0D6049B67423006A" displayOrder="0" width="100" anonymous="true" id="32"/>
-    <column type="0" name="Keyhand" displayOrder="0" width="100" anonymous="true" id="33"/>
-    <column type="0" name="ATV-0D6049B674230164" displayOrder="0" width="100" anonymous="true" id="34"/>
+    <column type="0" name="ATV-0D6049B67423006A" displayOrder="0" width="100" anonymous="true" id="32">
+     <elementSeq exposures="149-158" val="1" id="32"/>
+     <elementSeq exposures="159-160" val="2" id="32"/>
+     <elementSeq exposures="161-216" val="3" id="32"/>
+    </column>
+    <column type="0" name="Keyhand" displayOrder="0" width="100" anonymous="true" id="33">
+     <elementSeq exposures="165-167" val="1" id="33"/>
+     <elementSeq exposures="168-172" val="2" id="33"/>
+     <elementSeq exposures="173-174" val="3" id="33"/>
+     <elementSeq exposures="175-176" val="4" id="33"/>
+     <elementSeq exposures="177-178" val="5" id="33"/>
+     <elementSeq exposures="179-216" val="6" id="33"/>
+    </column>
+    <column type="0" name="ATV-0D6049B674230164" displayOrder="0" width="100" anonymous="true" id="34">
+     <elementSeq exposures="165-167" val="1" id="34"/>
+     <elementSeq exposures="168-172" val="6" id="34"/>
+     <elementSeq exposures="173-174" val="2" id="34"/>
+     <elementSeq exposures="175-176" val="3" id="34"/>
+     <elementSeq exposures="177-178" val="4" id="34"/>
+     <elementSeq exposures="179-216" val="5" id="34"/>
+    </column>
     <column type="0" name="ATV-0D6049B6742301E1" displayOrder="0" width="100" anonymous="true" id="35">
      <elementSeq exposures="183-184" val="1" id="35"/>
      <elementSeq exposures="185-186" val="2" id="35"/>
@@ -1028,8 +1344,15 @@
      <elementSeq exposures="279-282" val="11" id="36"/>
      <elementSeq exposures="283-310" val="12" id="36"/>
     </column>
-    <column type="0" name="ATV-0D6049B6742302DB" displayOrder="0" width="100" anonymous="true" id="37"/>
-    <column type="0" name="ATV-0D6049B674230358" displayOrder="0" width="100" anonymous="true" id="38"/>
+    <column type="0" name="ATV-0D6049B6742302DB" displayOrder="0" width="100" anonymous="true" id="37">
+     <elementSeq exposures="197-216" val="1" id="37"/>
+    </column>
+    <column type="0" name="ATV-0D6049B674230358" displayOrder="0" width="100" anonymous="true" id="38">
+     <elementSeq exposures="197-206" val="1" id="38"/>
+     <elementSeq exposures="207-208" val="2" id="38"/>
+     <elementSeq exposures="209-210" val="3" id="38"/>
+     <elementSeq exposures="211-216" val="4" id="38"/>
+    </column>
     <column type="0" name="ATV-0D6049B6742303D5" displayOrder="0" width="100" anonymous="true" id="39">
      <elementSeq exposures="199-200" val="1" id="39"/>
      <elementSeq exposures="201-202" val="2" id="39"/>
@@ -1040,17 +1363,38 @@
     </column>
     <column type="0" name="ATV-0D6049B6742945DA" displayOrder="0" width="100" anonymous="true" id="40"/>
     <column type="0" name="ATV-0D6049B67429465D" displayOrder="0" width="100" anonymous="true" id="41"/>
-    <column type="0" name="ATV-0D6049B67429FC27" displayOrder="0" width="100" anonymous="true" id="42"/>
+    <column type="0" name="ATV-0D6049B67429FC27" displayOrder="0" width="100" anonymous="true" id="42">
+     <elementSeq exposures="79-80" val="7" id="42"/>
+     <elementSeq exposures="81-82" val="8" id="42"/>
+     <elementSeq exposures="83-84" val="5" id="42"/>
+     <elementSeq exposures="85-86" val="6" id="42"/>
+     <elementSeq exposures="87-88" val="1" id="42"/>
+     <elementSeq exposures="89-90" val="2" id="42"/>
+     <elementSeq exposures="91-94" val="3" id="42"/>
+     <elementSeq exposures="95-106" val="4" id="42"/>
+    </column>
     <column type="0" name="ATV-0D6049B6742A02B5" displayOrder="0" width="100" anonymous="true" id="43">
      <elementSeq exposures="1-40" val="1" id="43"/>
      <elementSeq exposures="41-72" val="2" id="43"/>
-     <elementSeq exposures="73-107" val="3" id="43"/>
-     <elementSeq exposures="108-115" val="4" id="43"/>
+     <elementSeq exposures="73-106" val="3" id="43"/>
+     <elementSeq exposures="107-115" val="4" id="43"/>
      <elementSeq exposures="116-117" val="5" id="43"/>
      <elementSeq exposures="118-148" val="6" id="43"/>
      <elementSeq exposures="217-310" val="7" id="43"/>
     </column>
-    <column type="0" name="ATV-0D6049B6742A0332" displayOrder="0" width="100" anonymous="true" id="44"/>
+    <column type="0" name="ATV-0D6049B6742A0332" displayOrder="0" width="100" anonymous="true" id="44">
+     <elementSeq exposures="1-40" val="1" id="44"/>
+     <elementSeq exposures="41-72" val="2" id="44"/>
+     <elementSeq exposures="73-106" val="3" id="44"/>
+     <elementSeq exposures="107-115" val="4" id="44"/>
+     <elementSeq exposures="116-117" val="5" id="44"/>
+     <elementSeq exposures="118-148" val="6" id="44"/>
+     <elementSeq exposures="149-152" val="7" id="44"/>
+     <elementSeq exposures="153-158" val="8" id="44"/>
+     <elementSeq exposures="159-161" val="9" id="44"/>
+     <elementSeq exposures="162-216" val="10" id="44"/>
+     <elementSeq exposures="217-310" val="11" id="44"/>
+    </column>
    </columns>
    <options>
     <defaultDisplay val="Display"/>
@@ -2190,7 +2534,6 @@
      </module>
      <group name="roughs-G" pos="124,-475,12">
       <options>
-       <disabled val="true"/>
        <collapsed val="true"/>
        <subnodeCollapsed val="true"/>
        <showsPublished val="true"/>
@@ -2225,7 +2568,6 @@
        </module>
        <module type="READ" name="carbase" pos="0,0,28" publishUnderTab="carbase">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -2338,7 +2680,6 @@
        </module>
        <module type="READ" name="Rightroughs" pos="-12,0,27" publishUnderTab="roughs">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -2451,7 +2792,6 @@
        </module>
        <module type="READ" name="handshift" pos="0,0,21" publishUnderTab="handshift">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -2564,7 +2904,6 @@
        </module>
        <module type="READ" name="glassesrough" pos="0,0,25" publishUnderTab="glassesrough">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -2677,7 +3016,6 @@
        </module>
        <module type="READ" name="leftroughs" pos="-10,0,29" publishUnderTab="keys2">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -2790,7 +3128,6 @@
        </module>
        <module type="READ" name="shift" pos="0,0,22" publishUnderTab="shift">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -2903,7 +3240,6 @@
        </module>
        <module type="READ" name="headrough" pos="0,0,26" publishUnderTab="headrough">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -3016,7 +3352,6 @@
        </module>
        <module type="READ" name="wheel" pos="0,0,23" publishUnderTab="wheel">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -3129,7 +3464,6 @@
        </module>
        <module type="READ" name="sparkle" pos="0,0,24" publishUnderTab="sparkle">
         <options>
-         <disabled val="true"/>
          <collapsed val="false"/>
          <version val="1"/>
         </options>
@@ -3264,6 +3598,7 @@
      </group>
      <group name="car-G" pos="250,-444,9">
       <options>
+       <disabled val="true"/>
        <collapsed val="false"/>
        <subnodeCollapsed val="true"/>
        <showsPublished val="true"/>
@@ -6088,11 +6423,11 @@
    </metas>
    <timelineOrderer>
     <soundLayer soundName="diologuetest" index="0"/>
-    <soundLayer soundName="gearshift" index="2"/>
-    <soundLayer soundName="car-startingedit" index="1"/>
-    <soundLayer soundName="windhieldwipersedit" index="5"/>
-    <soundLayer soundName="racemusic" index="3"/>
     <soundLayer soundName="winkedit" index="4"/>
+    <soundLayer soundName="racemusic" index="3"/>
+    <soundLayer soundName="gearshift" index="2"/>
+    <soundLayer soundName="windhieldwipersedit" index="5"/>
+    <soundLayer soundName="car-startingedit" index="1"/>
    </timelineOrderer>
   </scene>
  </scenes>
